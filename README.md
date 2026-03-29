@@ -1,2 +1,3 @@
-# project-rvcjrl
-Generated scaffold
+{
+  "files": {
+    "README.md": "# Project Repository\n\nThis repository contains the scaffolding for a new project, following the default stack:\n- **Backend**: Python (Flask)\n- **Frontend**: Next.js\n- **Database**: PostgreSQL\n\n## Getting Started\n\nTo get the project running locally using Docker Compose:\n\n1.  **Clone the repository:**\n    bash\n    git clone <YOUR_REPO_URL>\n    cd <YOUR_REPO_NAME>\n    \n\n2.  **Create a `.env` file:**\n    Copy `.env.example` to `.env` and fill in the required environment variables.\n
